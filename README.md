@@ -124,7 +124,7 @@ python scripts/batch_round5.py
 
 ## 📄 许可证
 
-- **代码与标注数据**：MIT License
+- **原创代码、文档及可依法授权的原创标注成果**：[MITNC-1.0（MIT + NO CLAUDE）](LICENSE)。此前已按 MIT 授予的许可继续有效；第三方数据、原文及权利未明确的衍生材料不在本次授权范围内，详见 [NOTICE.md](NOTICE.md)。
 - **原始考古报告**：版权归原出版单位所有
 
 ## 🙏 致谢
